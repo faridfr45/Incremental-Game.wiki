@@ -79,3 +79,4 @@ Dengan menggunakan Tap Area dapat dengan mudah mengatur ukuran dan letak area ya
 
 
 ### 4.2. Activity Diagram
+![Activity Diagram](https://user-images.githubusercontent.com/89561572/136225760-6fdfe531-0753-400a-803f-5d044d54094d.png)
